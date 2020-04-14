@@ -1,6 +1,6 @@
 <html>
 <body>
-<img src="./img/twipe.jpeg" alt="Robot" width="700" height="500"> 
+<img src="./img/twipe.jpeg" alt="Robot" width="800" height="500"> 
 <p>
 This wiki is all about the TWIPe robot. 
 
