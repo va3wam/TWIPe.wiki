@@ -13,6 +13,7 @@ The design goals of this iteration of robot build on the goals of the last iters
     <li>Implement best practices and standards for VA3WAM projects</li>
     <li>Achieve stable MQTT QOS1 bi-directional communication with an embedded system</li>
     <li>Create a stable PID balancing algorithm</li>
+    <li>Understand and document motor power and torque requirements for balancing</li>
 </ul>
 
 <h2>Design</h2>
