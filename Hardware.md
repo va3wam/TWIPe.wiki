@@ -1,6 +1,6 @@
 <html>
 <body>
-<img src="./img/twipe.jpeg" alt="Robot" width="800" height="500"> 
+<img src="./img/workshop.jpeg" alt="Robot" width="800" height="500"> 
 <p>
 
 This page discusses the hardware used for the TWIPe robot.
