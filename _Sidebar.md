@@ -8,6 +8,7 @@
         <li><a href="https://github.com/va3wam/TWIPe/wiki/Home">Home</a></li>
         <li><a href="https://github.com/va3wam/TWIPe/wiki/Hardware">Hardware</a></li>
         <li><a href="https://github.com/va3wam/TWIPe/wiki/Software">Software</a></li>
+        <li><a href="https://github.com/va3wam/TWIPe/wiki/Balancing-Methods">Balancing Methods</a></li>
         <li><a href="https://github.com/va3wam/TWIPe/wiki/Messaging">Messaging</a></li>
         <li><a href="https://github.com/va3wam/TWIPe/wiki/Circuitry">Circuitry</a></li>
         <li><a href="https://github.com/va3wam/TWIPe/wiki/History">History</a></li>

@@ -1,0 +1,27 @@
+<html>
+<body>
+<img src="./img/twipe.jpeg" alt="Robot" width="700" height="500"> 
+<p>
+This page discussed different balancing mothods that can be used for a TWIP robot.
+
+<h2>Approaches</h2>
+<ol>
+    <li>PID control,</li> 
+    <li>Linear-Quadratic Regulator (LQR)</li> 
+    <li>Slide Mode Control (SMC).</li>
+</ol>
+
+<h2>White paper</h2>
+This is a <a href="https://www.researchgate.net/publication/299282248_Controllers_Comparison_to_stabilize_a_Two-wheeled_Inverted_Pendulum_PID_LQR_and_Sliding_Mode_Control">study</a> comparing the three approaches. You rcan see a <a href="https://github.com/va3wam/TWIPi/blob/master/General/doc/1-s2.0-S0957415815000963-main.pdf">PDF</a> of the study kept in this repository as well. The study concludes that 
+
+<code>
+SMC presented the best ISE for both cases, without disturbances and with disturbances. From implementation point of view, LQR and SMC are easy to design, and PID does not need a model to be tuned. The Two-wheeled Inverted Pendulum is a good teaching tool for learning conventional and modern 
+control strategies.
+</code> 
+
+The study uses the simulation software Simulink Metlab which we have also discussed in the past.
+
+This thesis seems to use concepts from links above, see <a href="https://scholarworks.umass.edu/cgi/viewcontent.cgi?article=1112&context=masters_theses_2">chapter 4</a>.
+<b>Note that this paper advocates using LQR vs PID as a controller approach, something that we have chatted about in the past, and which is discussed <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.545.6096&rep=rep1&type=pdf">here</a></b>
+</p>
+</html>
