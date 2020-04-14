@@ -12,7 +12,7 @@ The design goals of this iteration of robot build on the goals of the last iters
     <li>Implement best practices and standards for VA3WAM projects</li>
     <li>Achieve stable MQTT QOS1 bi-directional communication with an embedded system</li>
     <li>Create a stable PID balancing algorithm</li>
-<ul>
+</ul>
 
 <h2>Design</h2>
 <img align="right" src="./img/twipe.jpeg" width="300" height="350">
