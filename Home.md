@@ -9,6 +9,7 @@ The design goals of this iteration of robot build on the goals of the last iters
 <ul>
     <li>Establish an outsource sevice for PCB fabrication</li>
     <li>Build a robot chassis in plastic</li>
+    <li>Implement a quick-release battery system</li>
     <li>Implement best practices and standards for VA3WAM projects</li>
     <li>Achieve stable MQTT QOS1 bi-directional communication with an embedded system</li>
     <li>Create a stable PID balancing algorithm</li>
