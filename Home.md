@@ -4,7 +4,7 @@
 <p>
 This wiki is all about the TWIPe robot. 
 
-<h2>Design Goals</h2>
+<h2>Goals</h2>
 The design goals of this iteration of robot build on the goals of the last iterstion and are as follows:
 <ul>
     <li>Establish an outsource sevice for PCB fabrication</li>
