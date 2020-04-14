@@ -1,6 +1,6 @@
 <html>
 <body>
-<img src="./img/twipe.jpeg" alt="Robot"> 
+<img src="./img/workBench.jpeg" alt="Robot" width="800" height="500"> 
 <p>
 
 We have been pursuing the idea of a balancing robot for several years. Over time our approach has become more professional and refined but the basic goal has remained the same. We first got the idea of building this type of robot when we read about this thing called a <a href="https://en.wikipedia.org/wiki/Ballbot">Ballbot</a> that Prof. Ralph Hollis and his team developed at the Robotics Institute at Carnegie Mellon University. Since that time in 2005 building balancing robots has pretty much become a right of passage for many and we have heeded the call. As we have developed various versions of balancing robot we have continually updated the tools and hardware that we use. We have also enjoyed watching people online posting their take on this now classic project archetype.
