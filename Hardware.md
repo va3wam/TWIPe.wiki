@@ -4,7 +4,7 @@
         <p>
         This page discusses the hardware used for the TWIPIe robot.
         <h1>Motors</h1>
-        TWIPe uses stepper motors to drive the wheels for balance and locomotion as well as servo motors for head movement (future plan). 
+        TWIPe uses stepper motors to drive the wheels for balance and locomotion. A future plan is to also use servo motors for head movement. 
 
         <h2>Stepper Motors</h2>
         We have now experimented three different stepper motor models. All are Nema17 which denotes the dimensions and screw hole placements for the face plate, though it does not seem to indicate the depth of the motor as we have noted variations in the three models that we have tested. Stepper motors are known as open loop because there is no feedback mechanism that can be used to determine if the command to rotate the motor coils results in actual rotation or not. This has proven to be an issue for us as we have been using what we now understand to be under powered motors for our balancing robots up until this point. We are in the process of becoming a little more methodical in selecting our motors using a more traditional engineering approach. Here are some helpful links that have helped guide us during this process.
