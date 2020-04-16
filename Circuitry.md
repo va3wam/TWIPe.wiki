@@ -76,6 +76,8 @@ Use this diagram to wire up the calibration circuit
 <li>Put the negative probe to ground and the positive probe to the POT</li>
 <li>Turn the POT until the meter reads 0.2V (200 mV)</li>
 </ul>
- 
+
+<h1>Huzzah32 Pin-out</h1>
+When writing code for the TWIPe robot it is handy to know the use of each of the pins of the ESP32. You can find that information <a href="https://github.com/va3wam/TWIPe/blob/master/doc/sb7D-pinouts-CPU.pdf">here</a>.    
 </p>
 </html>
