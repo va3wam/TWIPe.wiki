@@ -2,7 +2,9 @@
 <body>
 <img src="./img/PCB.jpeg" alt="Circuit" width="800" height="500"> 
 <p>
-The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of children boards including the MPU6050 IMU, the DRV8825 motor controller and the Huzzah32. 
+The TWIPe robot is made up of a power PCB and a main PCB. 
+<h1>Main PCB</h1>
+The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of child PCBs including the GY521 that handles I2C communication to an MPU6050 chip, the DRV8825 motor controller and the Huzzah32 which hosts the EP32 SOC. Details about these child PCBs can be found <a href="https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components">here</a>. Please refer to the <a href="https://github.com/va3wam/TWIPe/blob/master/doc/SB7D-power-wiring-2.pdf">wiring diagram</a> to connect the battery power board and main board. 
 
 <h1>DRV8825 Motor Controller</h1>
 Full details regarding this controller can be found <a href="https://www.pololu.com/product/2133">here</a>. These drivers need to be calibrated to pass the correct current to the motors of the robot.
