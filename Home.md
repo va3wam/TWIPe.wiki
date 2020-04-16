@@ -23,7 +23,7 @@ TWIPe's chassis measures 8.5" tall by 5.25" wide by 3.75" deep. When the wheels 
 </p>
 <p>
 <h2>Front Panel</h2>
-<img align="right" src="./img/FrontPanel.png" width="600" height="500">
+<img align="right" src="https://github.com/va3wam/TWIPe/blob/master/img/FrontPanel.png" width="400" height="150">
 The front panel features four coloured buttons and a <a href="https://en.wikipedia.org/wiki/USB">USB 2.0 Type B socket</a>. The USB socket connects to the Huzzah32 development daughter board. The buttons are both input devices and LEDs that provide some  information. The following table summarizes what the buttons and their accompanying LEDs do.
 
 <table>
