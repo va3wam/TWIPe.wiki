@@ -6,6 +6,9 @@ The TWIPe robot is made up of a power PCB and a main PCB.
 <h1>Main PCB</h1>
 The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of child PCBs including the GY521 that handles I2C communication to an MPU6050 chip, the DRV8825 motor controller and the Huzzah32 which hosts the EP32 SOC. Details about these child PCBs can be found <a href="https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components">here</a>. Please refer to the <a href="https://github.com/va3wam/TWIPe/blob/master/doc/SB7D-power-wiring-2.pdf">wiring diagram</a> to connect the battery power board and main board. 
 
+<h1>Power PCB</h1>
+Battery power comes from a <a href="https://www.canadiantire.ca/en/pdp/mastercraft-20v-max-2-0ah-battery-charger-starter-kit-90w-0547561p.html?rrec=true#spc">Mastercraft 20V max Lithium-ion 2Ah battery</a> and is conditioned and converted to 3.3VDC, 5VDC  and 12VDC via the 
+<a href="https://www.droking.com/LM2596-Multiple-Output-Power-Supply-Module-DC-5-40V-to-3.3V-5V-12V-ADJ-4-way-Buck-Converter-Voltage-Regulator-Adapter-Driver-Module">LM2596 Multiple Output Power Supply Module DC 5~40V to 3.3V 5V 12V ADJ 4-way Buck Converter/Voltage Regulator/Adapter/Driver Module</a> manufactured by <a href="https://www.droking.com/">Drok</a>.  
 <h1>DRV8825 Motor Controller</h1>
 Full details regarding this controller can be found <a href="https://www.pololu.com/product/2133">here</a>. These drivers need to be calibrated to pass the correct current to the motors of the robot.
 
