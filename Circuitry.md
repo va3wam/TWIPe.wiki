@@ -10,8 +10,11 @@ The PCB for this robot was designed using Eagle and was fabricated using the <a 
 The SB7D version of the main PCB has a grounding bug that causes the integrated button LEDs on the robot's front panel to not work properly. A fix for this is to install a jumper wire between capacitor 2 and capacitor 8 as illustrated by the purple line in the following image:
 <img align="left" src="https://github.com/va3wam/TWIPe/blob/master/img//circuit-fix1.png" alt="Jumper fix" style="width:100%"> 
 
-<br><br>
+</p>
+<p>
+
 <h1>Power PCB</h1>
+
 Battery power comes from a <a href="https://www.canadiantire.ca/en/pdp/mastercraft-20v-max-2-0ah-battery-charger-starter-kit-90w-0547561p.html?rrec=true#spc">Mastercraft 20V max Lithium-ion 2Ah battery</a> and is conditioned and converted to 3.3VDC, 5VDC  and 12VDC via the 
 <a href="https://www.droking.com/LM2596-Multiple-Output-Power-Supply-Module-DC-5-40V-to-3.3V-5V-12V-ADJ-4-way-Buck-Converter-Voltage-Regulator-Adapter-Driver-Module">LM2596 Multiple Output Power Supply Module DC 5~40V to 3.3V 5V 12V ADJ 4-way Buck Converter/Voltage Regulator/Adapter/Driver Module</a> manufactured by <a href="https://www.droking.com/">Drok</a>.  
 <h1>DRV8825 Motor Controller</h1>
