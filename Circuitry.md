@@ -6,6 +6,12 @@ The TWIPe robot is made up of a power PCB and a main PCB.
 <h1>Main PCB</h1>
 The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of child PCBs including the GY521 that handles I2C communication to an MPU6050 chip, the DRV8825 motor controller and the Huzzah32 which hosts the EP32 SOC. Details about these child PCBs can be found <a href="https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components">here</a>. Please refer to the <a href="https://github.com/va3wam/TWIPe/blob/master/doc/SB7D-power-wiring-2.pdf">wiring diagram</a> to connect the battery power board and main board. 
 
+<h2>Huzzah32 Pin-out</h2>
+When writing code for the TWIPe robot it is handy to know the use of each of the pins of the ESP32. You can find that information <a href="https://github.com/va3wam/TWIPe/blob/master/doc/sb7D-pinouts-CPU.pdf">here</a>.    
+
+<h2>Testing Circuit</h2>
+To test the PCB please load <a href="https://github.com/va3wam/TWIPeTest">this</a> code into the robot and use the console to see the results of the canned tests.
+
 <h2>Grounding Bug</h2>
 The SB7D version of the main PCB has a grounding bug that causes the integrated button LEDs on the robot's front panel to not work properly. A fix for this is to install a jumper wire between capacitor 2 and capacitor 8 as illustrated by the purple line in the following image:
 <br>
@@ -84,10 +90,5 @@ Use this diagram to wire up the calibration circuit
 <li>Turn the POT until the meter reads 0.2V (200 mV)</li>
 </ul>
 
-<h1>Huzzah32 Pin-out</h1>
-When writing code for the TWIPe robot it is handy to know the use of each of the pins of the ESP32. You can find that information <a href="https://github.com/va3wam/TWIPe/blob/master/doc/sb7D-pinouts-CPU.pdf">here</a>.    
-
-<h1>Testing Circuit</h1>
-To test the PCB please load <a href="https://github.com/va3wam/TWIPeTest">this</a> code into the robot and use the console to see the results of the canned tests.
 </p>
 </html>
