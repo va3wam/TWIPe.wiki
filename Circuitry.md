@@ -8,10 +8,7 @@ The PCB for this robot was designed using Eagle and was fabricated using the <a 
 
 <h2>Grounding Bug</h2>
 The SB7D version of the main PCB has a grounding bug that causes the integrated button LEDs on the robot's front panel to not work properly. A fix for this is to install a jumper wire between capacitor 2 and capacitor 8 as seen in figure 1.
-<figure>
 <img align="left" src="https://github.com/va3wam/TWIPe/blob/master/img//circuit-fix1.png" alt="Jumper fix" style="width:100%"> 
-<figcaption>Fig.1 - Jumper wire grounding fix.</figcaption>
-</figure>
 
 <h1>Power PCB</h1>
 Battery power comes from a <a href="https://www.canadiantire.ca/en/pdp/mastercraft-20v-max-2-0ah-battery-charger-starter-kit-90w-0547561p.html?rrec=true#spc">Mastercraft 20V max Lithium-ion 2Ah battery</a> and is conditioned and converted to 3.3VDC, 5VDC  and 12VDC via the 
