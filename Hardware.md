@@ -75,6 +75,7 @@ AMBER switch
  <a href="https://www.digikey.ca/product-detail/en/UB16SKG035D-DD/UB16SKG035D-DD-ND/1027349?utm_medium=email&utm_source=oce&utm_campaign=3042_OCE20RT&utm_content=productdetail_CA&utm_cid=966626&so=63209364&mkt_tok=eyJpIjoiTldZM05qZ3hNR1k1TmpVMCIsInQiOiJ3YjRsS2NOWGV5RVlycXdGd1JMOGpHcmVCbUdUUzdzY2pEb01nRzJ6UzFRM2sxeDc4YnlnOURaSTFVTW1LeUdvZVpBXC8xakUzQ1o5XC85Zm5pNkNsb083UTYwZkwxZW9tUE9tbHcwblNBaUNhWVhySjY2WnE1ZlNuTXZVdFhQczE0In0%3D">here</a>. 
 </td>
 </tr>
+<br><br>
 <h1>Nuts and Bolts</h1>
 In this robot we managed to standardize on a small number of not and bolt sizes but in future projects we will reduce the variation even more. For now however, the bolt sizes for motor mounting and chassis construciton are different.
 
