@@ -79,5 +79,8 @@ Use this diagram to wire up the calibration circuit
 
 <h1>Huzzah32 Pin-out</h1>
 When writing code for the TWIPe robot it is handy to know the use of each of the pins of the ESP32. You can find that information <a href="https://github.com/va3wam/TWIPe/blob/master/doc/sb7D-pinouts-CPU.pdf">here</a>.    
+
+<h1>Testing Circuit</h1>
+To test the PCB please load <a href="https://github.com/va3wam/TWIPeTest">this</a> code into the robot and use the console to see the results of the canned tests.
 </p>
 </html>
