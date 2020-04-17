@@ -20,7 +20,8 @@ We have now experimented three different stepper motor models. All are Nema17 wh
 </ul>
 
 <h3>First Model Used</h3>
-The motor that we first tried to balance with was the SY42STH38-0406A. The specification for this motors is <a href="https://github.com/va3wam/TWIPi/blob/master/General/doc/unipolar_stepper_motor-specs.pdf">here</a>. This motor is what is called a uni-polar stepper motor. Uni-polar means that the motor has 4 coils. The stepper motor driver that we are using (see elsewhere on this Wiki for details) is designed for bi-polar stepper motors so we used a compromise wiring technique that effectively treated this motor as if it was bi-polar. We always wondered how much torque we were sacrificing by doing this but it was not until we tried the second motor. <b>This motor handles 0.4Amps per coil.</b>
+<img align="left" src="./img/rbsoy03-soyo-unipolar-stepper-motor_1.jpg" width="200" height="200">
+The motor that we first tried to balance with was the SY42STH38-0406A manufactued by <a href="https://www.robotshop.com/en/soyo-en.html">SOYO</a>. It can be <a href="https://www.robotshop.com/en/rbsoy03-soyo-unipolar-stepper-motor.html">sourced</a> from the <a href="https://www.robotshop.com/en/">Robot Shop</a>. The specification for this motors is <a href="https://github.com/va3wam/TWIPi/blob/master/General/doc/unipolar_stepper_motor-specs.pdf">here</a>. This motor is what is called a <a href="https://en.wikipedia.org/wiki/Unipolar_motor">uni-polar</a> stepper motor, meaning that the motor has 4 coils. The stepper motor driver that we are using (see <a href="https://github.com/va3wam/TWIPe/wiki/Circuitry">Circuit wiki page</a> for details) is designed for bi-polar stepper motors so we used a compromise wiring technique that effectively treated this motor as if it was bi-polar. We always wondered how much torque we were sacrificing by doing this but it was not until we tried the second motor. <b>This motor handles 0.4Amps per coil.</b>
 
 <h3>Second Model Used</h3>
 The second motor that we tried out was the 17HS13-0404S1. The specification for this motor is <a href="https://www.omc-stepperonline.com/nema-17-bipolar-18deg-26ncm-368ozin-04a-12v-42x42x34mm-4-wires-17hs13-0404s1.html">here</a>. These motors like the first ones seemed to be very under powered. It was at this point that we started to educate ourselves about motor torque using many sources including those noted above. 
@@ -35,8 +36,45 @@ We plan to add an articulated head to TWIPi in the future. The motor that we are
 
 <h1>Switches</h1>
 <img align="left" src="./img/amberButton.jpg" width="100" height="100">
-The specification for the front panel switches used on the TWIPe robot can be seen <a href="./doc/UB Single LED.pdf">here</a>. They an be sourced from Digikey <a href="https://www.digikey.ca/product-detail/en/UB16SKG035D-DD/UB16SKG035D-DD-ND/1027349?utm_medium=email&utm_source=oce&utm_campaign=3042_OCE20RT&utm_content=productdetail_CA&utm_cid=966626&so=63209364&mkt_tok=eyJpIjoiTldZM05qZ3hNR1k1TmpVMCIsInQiOiJ3YjRsS2NOWGV5RVlycXdGd1JMOGpHcmVCbUdUUzdzY2pEb01nRzJ6UzFRM2sxeDc4YnlnOURaSTFVTW1LeUdvZVpBXC8xakUzQ1o5XC85Zm5pNkNsb083UTYwZkwxZW9tUE9tbHcwblNBaUNhWVhySjY2WnE1ZlNuTXZVdFhQczE0In0%3D">here</a>. 
+The switches that are used on the front panel of the TWIPe robot are manfufactured by <a href="https://www.nkk.com/">NKK Switches</a>. The specification for these switches are in this <a href="./doc/UB Single LED.pdf">product specification</a>. They an be sourced from Digikey as follows:
 
+<table>
+
+<tr>
+<td>
+WHITE switch
+</td>
+<td>
+ <a href="https://www.digikey.ca/product-detail/en/UB16SKW035D-JB/360-3177-ND/4512850?utm_medium=email&utm_source=oce&utm_campaign=3042_OCE20RT&utm_content=productdetail_CA&utm_cid=966626&so=63209364&mkt_tok=eyJpIjoiTldZM05qZ3hNR1k1TmpVMCIsInQiOiJ3YjRsS2NOWGV5RVlycXdGd1JMOGpHcmVCbUdUUzdzY2pEb01nRzJ6UzFRM2sxeDc4YnlnOURaSTFVTW1LeUdvZVpBXC8xakUzQ1o5XC85Zm5pNkNsb083UTYwZkwxZW9tUE9tbHcwblNBaUNhWVhySjY2WnE1ZlNuTXZVdFhQczE0In0%3D">Product Page</a>. 
+</td>
+</tr>
+
+<tr>
+<td>
+RED switch
+</td>
+<td>
+ <a href="https://www.digikey.ca/product-detail/en/UB16SKG035C-CC/UB16SKG035C-CC-ND/1027348?utm_medium=email&utm_source=oce&utm_campaign=3042_OCE20RT&utm_content=productdetail_CA&utm_cid=966626&so=63209364&mkt_tok=eyJpIjoiTldZM05qZ3hNR1k1TmpVMCIsInQiOiJ3YjRsS2NOWGV5RVlycXdGd1JMOGpHcmVCbUdUUzdzY2pEb01nRzJ6UzFRM2sxeDc4YnlnOURaSTFVTW1LeUdvZVpBXC8xakUzQ1o5XC85Zm5pNkNsb083UTYwZkwxZW9tUE9tbHcwblNBaUNhWVhySjY2WnE1ZlNuTXZVdFhQczE0In0%3D">Product Page</a>. 
+</td>
+</tr>
+
+<tr>
+<td>
+GREEN switch
+</td>
+<td>
+ <a href="https://www.digikey.ca/product-detail/en/UB16SKG035F-FF/UB16SKG035F-FF-ND/1027350?utm_medium=email&utm_source=oce&utm_campaign=3042_OCE20RT&utm_content=productdetail_CA&utm_cid=966626&so=63209364&mkt_tok=eyJpIjoiTldZM05qZ3hNR1k1TmpVMCIsInQiOiJ3YjRsS2NOWGV5RVlycXdGd1JMOGpHcmVCbUdUUzdzY2pEb01nRzJ6UzFRM2sxeDc4YnlnOURaSTFVTW1LeUdvZVpBXC8xakUzQ1o5XC85Zm5pNkNsb083UTYwZkwxZW9tUE9tbHcwblNBaUNhWVhySjY2WnE1ZlNuTXZVdFhQczE0In0%3D">Product Page</a>. 
+</td>
+</tr>
+
+<tr>
+<td>
+AMBER switch
+</td>
+<td>
+ <a href="https://www.digikey.ca/product-detail/en/UB16SKG035D-DD/UB16SKG035D-DD-ND/1027349?utm_medium=email&utm_source=oce&utm_campaign=3042_OCE20RT&utm_content=productdetail_CA&utm_cid=966626&so=63209364&mkt_tok=eyJpIjoiTldZM05qZ3hNR1k1TmpVMCIsInQiOiJ3YjRsS2NOWGV5RVlycXdGd1JMOGpHcmVCbUdUUzdzY2pEb01nRzJ6UzFRM2sxeDc4YnlnOURaSTFVTW1LeUdvZVpBXC8xakUzQ1o5XC85Zm5pNkNsb083UTYwZkwxZW9tUE9tbHcwblNBaUNhWVhySjY2WnE1ZlNuTXZVdFhQczE0In0%3D">here</a>. 
+</td>
+</tr>
 <h1>Nuts and Bolts</h1>
 In this robot we managed to standardize on a small number of not and bolt sizes but in future projects we will reduce the variation even more. For now however, the bolt sizes for motor mounting and chassis construciton are different.
 
