@@ -33,6 +33,10 @@ In selecting this motor we educated ourselves about servo motors and came to rea
 <h3>Servo Motors</h3>
 We plan to add an articulated head to TWIPi in the future. The motor that we are using during the prototype phase is the Miuzei Micro Servo 9g. The specification for this motor is <a href="http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf">here</a>. We drive them using the Adafruit PCA9685 16 channel servo driver. The details for this driver can be found <a href="http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf">here</a>.
 
+<h1>Switches</h1>
+<img align="left" src="./doc/amberButton.jpg" width="100" height="100">
+The specification for the front panel switches used on the TWIPe robot can be seen <a href="./doc/UB Single LED.pdf">here</a>. They an be sourced from Digikey <a href="https://www.digikey.ca/product-detail/en/UB16SKG035D-DD/UB16SKG035D-DD-ND/1027349?utm_medium=email&utm_source=oce&utm_campaign=3042_OCE20RT&utm_content=productdetail_CA&utm_cid=966626&so=63209364&mkt_tok=eyJpIjoiTldZM05qZ3hNR1k1TmpVMCIsInQiOiJ3YjRsS2NOWGV5RVlycXdGd1JMOGpHcmVCbUdUUzdzY2pEb01nRzJ6UzFRM2sxeDc4YnlnOURaSTFVTW1LeUdvZVpBXC8xakUzQ1o5XC85Zm5pNkNsb083UTYwZkwxZW9tUE9tbHcwblNBaUNhWVhySjY2WnE1ZlNuTXZVdFhQczE0In0%3D">here</a>. 
+
 <h1>Nuts and Bolts</h1>
 In this robot we managed to standardize on a small number of not and bolt sizes but in future projects we will reduce the variation even more. For now however, the bolt sizes for motor mounting and chassis construciton are different.
 
