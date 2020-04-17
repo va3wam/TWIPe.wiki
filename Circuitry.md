@@ -6,7 +6,7 @@ The TWIPe robot is made up of a power PCB and a main PCB.
 <h1>Main PCB</h1>
 <img align="left" src="./img/PCB.jpeg" width="200" height="200">
 The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of child PCBs including the GY521 that handles I2C communication to an MPU6050 chip, the DRV8825 motor controller and the Huzzah32 which hosts the EP32 SOC. Details about these child PCBs can be found <a href="https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components">here</a>. Please refer to the <a href="https://github.com/va3wam/TWIPe/blob/master/doc/SB7D-power-wiring-2.pdf">wiring diagram</a> to connect the battery power board and main board. 
-
+<br><br>
 <h2>Huzzah32 Pin-out</h2>
 When writing code for the TWIPe robot it is handy to know the use of each of the pins of the ESP32. You can find that information <a href="https://github.com/va3wam/TWIPe/blob/master/doc/sb7D-pinouts-CPU.pdf">here</a>.    
 
