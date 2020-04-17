@@ -8,6 +8,7 @@ The PCB for this robot was designed using Eagle and was fabricated using the <a 
 
 <h2>Grounding Bug</h2>
 The SB7D version of the main PCB has a grounding bug that causes the integrated button LEDs on the robot's front panel to not work properly. A fix for this is to install a jumper wire between capacitor 2 and capacitor 8 as illustrated by the purple line in the following image:
+<br>
 <img align="left" src="https://github.com/va3wam/TWIPe/blob/master/img//circuit-fix1.png" alt="Jumper fix" style="width:100%"> 
 <i>Figure 1: Jumper fix fr SB7D PCB</i>
 
