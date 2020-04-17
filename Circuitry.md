@@ -6,6 +6,10 @@ The TWIPe robot is made up of a power PCB and a main PCB.
 <h1>Main PCB</h1>
 The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of child PCBs including the GY521 that handles I2C communication to an MPU6050 chip, the DRV8825 motor controller and the Huzzah32 which hosts the EP32 SOC. Details about these child PCBs can be found <a href="https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components">here</a>. Please refer to the <a href="https://github.com/va3wam/TWIPe/blob/master/doc/SB7D-power-wiring-2.pdf">wiring diagram</a> to connect the battery power board and main board. 
 
+<h2>Grounding Bug</h2>
+The SB7D version of the main PCB has a grounding bug that causes the integrated button LEDs on the robot's front panel to not work properly. A fix for this is to install a jumper wire between capacitor 2 and capacitor 8 as seen in this image.
+<img align="left" src="./img/circuit-fix1.png" alt="Circuit" width="800" height="500"> 
+
 <h1>Power PCB</h1>
 Battery power comes from a <a href="https://www.canadiantire.ca/en/pdp/mastercraft-20v-max-2-0ah-battery-charger-starter-kit-90w-0547561p.html?rrec=true#spc">Mastercraft 20V max Lithium-ion 2Ah battery</a> and is conditioned and converted to 3.3VDC, 5VDC  and 12VDC via the 
 <a href="https://www.droking.com/LM2596-Multiple-Output-Power-Supply-Module-DC-5-40V-to-3.3V-5V-12V-ADJ-4-way-Buck-Converter-Voltage-Regulator-Adapter-Driver-Module">LM2596 Multiple Output Power Supply Module DC 5~40V to 3.3V 5V 12V ADJ 4-way Buck Converter/Voltage Regulator/Adapter/Driver Module</a> manufactured by <a href="https://www.droking.com/">Drok</a>.  
