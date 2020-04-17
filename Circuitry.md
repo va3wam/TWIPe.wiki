@@ -20,9 +20,10 @@ The SB7D version of the main PCB has a grounding bug that causes the integrated 
 <i>Figure 1: Jumper fix for SB7D PCB</i>
 
 <h1>Power PCB</h1>
-<img align="left" src="./img/powerRegulator.jpg" width="200" height="200">
-<img align="right" src="./img/battery.jpg" width="200" height="200">
-The TWIPe robot features a quick connect battery interface designed for the <a href="https://www.canadiantire.ca/en/pdp/mastercraft-20v-max-2-0ah-battery-charger-starter-kit-90w-0547561p.html?rrec=true#spc">Mastercraft 20V max Lithium-ion 2Ah battery</a> and is conditioned and converted to 3.3VDC, 5VDC  and 12VDC via the 
+<img align="left" src="./img/battery.jpg" width="200" height="200">
+The TWIPe robot features a quick connect battery interface designed for the <a href="https://www.canadiantire.ca/en/pdp/mastercraft-20v-max-2-0ah-battery-charger-starter-kit-90w-0547561p.html?rrec=true#spc">Mastercraft 20V max Lithium-ion 2Ah battery</a> 
+<img align="right" src="./img/powerRegulator.jpg" width="200" height="200">
+and is conditioned and converted to 3.3VDC, 5VDC  and 12VDC via the 
 <a href="https://www.droking.com/LM2596-Multiple-Output-Power-Supply-Module-DC-5-40V-to-3.3V-5V-12V-ADJ-4-way-Buck-Converter-Voltage-Regulator-Adapter-Driver-Module">LM2596 Multiple Output Power Supply Module DC 5~40V to 3.3V 5V 12V ADJ 4-way Buck Converter/Voltage Regulator/Adapter/Driver Module</a> manufactured by <a href="https://www.droking.com/">Drok</a>.  
 <h1>DRV8825 Motor Controller</h1>
 Full details regarding this controller can be found <a href="https://www.pololu.com/product/2133">here</a>. These drivers need to be calibrated to pass the correct current to the motors of the robot.
