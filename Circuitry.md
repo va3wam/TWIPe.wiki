@@ -5,31 +5,12 @@
 The TWIPe robot is made up of a power PCB and a main PCB. 
 <h1>Main PCB</h1>
 <img align="left" src="./img/PCB.jpeg" width="200" height="200">
-The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of child PCBs including the GY521 that handles I2C communication to an MPU6050 chip, the DRV8825 motor controller and the Huzzah32 which hosts the EP32 SOC. Details about these child PCBs can be found <a href="https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components">here</a>. Please refer to the <a href="https://github.com/va3wam/TWIPe/blob/master/doc/SB7D-power-wiring-2.pdf">wiring diagram</a> to connect the battery power board and main board. The main PCB comes with a power monitoring circuit based on a MOSFET taking an analog reading from a voltage divider circuit. - I believe MOSFETs work opposite to transistors - set "gate" HIGH to disable, LOW to enable
-- so, in setup(), initialize MOSFET to disabled state by
-// turn OFF voltage divider connection to battery  
-    digitalWrite(gp_MOSFET_ENA,HIGH); 
+The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of child PCBs including the GY521 that handles I2C communication to an MPU6050 chip, the DRV8825 motor controller and the Huzzah32 which hosts the EP32 SOC. Details about these child PCBs can be found <a href="https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components">here</a>. Please refer to the <a href="https://github.com/va3wam/TWIPe/blob/master/doc/SB7D-power-wiring-2.pdf">wiring diagram</a> to connect the battery power board and main board. 
 
-- when you want to read battery value...
-// turn ON voltage divider connection to battery  
-      digitalWrite(gp_MOSFET_ENA,LOW);  
-// might need to wait a bit - not sure how fast MOSFET's respond ?
+<h2>Battery Level Monitoring</h2>
+The main PCB comes with a power monitoring circuit based on a <a href="https://en.wikipedia.org/wiki/MOSFET">MOSFET</a> taking an analog reading from a <a href="https://en.wikipedia.org/wiki/Voltage_divider">voltage divider</a> circuit. This is a brief summary of how this circuit works and how to derive the battery level from it. I believe MOSFETs work opposite to transistors - set "gate" HIGH to disable, LOW to enable - so initialize the MOSFET GPIO by putting it into a disabled state which turns OFF the voltage divider connection to battery. When you want to read battery value turn ON voltage divider connection to battery
+(might need to wait a bit - not sure how fast MOSFET's respond) then read the value from analog to digital converter. Next, convert adc_value to the voltage it represents. The voltage divider has 2200 Ohm resistor on top, and 270 Ohm on bottom. ADC expects analog input in range 0 - 3.3 Volts. ADC produces a proportional output from 0 to 4095 so the real voltage for the adc_value read is: <code>float real_volts = ( adc_value / 4095 ) * 3.3 * ( (270+2200) / 270 )</code> or, more concisely <code>float real_volts = adc_value * 0.007372</code>. Finally, Turn off MOSFET until next reading.   
 
-// read value from analog to digital converter
-       int adc_value = analogRead(gp_ADC_VOLTS);
-
-// convert adc_value to the voltage it represents
-// voltage divider has 2200 Ohm resistor on top, and 270 Ohm on bottom
-// ADC expects analog input in range 0 - 3.3 Volts
-// ADC produces a proportional output from 0 - 4095
-// so the real voltage for the adc_value read is:
-    float real_volts = ( adc_value / 4095 ) * 3.3 * ( (270+2200) / 270 )
-// or, more concisely, float real_volts = adc_value * 0.007372
-
-// and then turn off MOSFET until next reading  
-      digitalWrite(gp_MOSFET_ENA,HIGH);     
-
-<br><br>
 <h2>Huzzah32 Pin-out</h2>
 When writing code for the TWIPe robot it is handy to know the use of each of the pins of the ESP32. You can find that information <a href="https://github.com/va3wam/TWIPe/blob/master/doc/sb7D-pinouts-CPU.pdf">here</a>. 
 
