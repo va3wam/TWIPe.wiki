@@ -5,10 +5,7 @@
 The TWIPe robot is made up of a power PCB and a main PCB. 
 <h1>Main PCB</h1>
 <img align="left" src="./img/PCB.jpeg" width="200" height="200">
-The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of child PCBs including the GY521 that handles I2C communication to an MPU6050 chip, the DRV8825 motor controller and the Huzzah32 which hosts the EP32 SOC. Details about these child PCBs can be found <a href="https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components">here</a>. Please refer to the <a href="https://github.com/va3wam/TWIPe/blob/master/doc/SB7D-power-wiring-2.pdf">wiring diagram</a> to connect the battery power board and main board. 
-<br><br>
-<h2>Huzzah32 Pin-out</h2>
-When writing code for the TWIPe robot it is handy to know the use of each of the pins of the ESP32. You can find that information <a href="https://github.com/va3wam/TWIPe/blob/master/doc/sb7D-pinouts-CPU.pdf">here</a>. The main PCB comes with a power monitoring circuit based on a MOSFET taking an analog reading from a voltage divider circuit. - I believe MOSFETs work opposite to transistors - set "gate" HIGH to disable, LOW to enable
+The PCB for this robot was designed using Eagle and was fabricated using the <a href="https://www.pcbway.com/">PCBWAY</a> fabrication service. The main PCB hosts a couple of child PCBs including the GY521 that handles I2C communication to an MPU6050 chip, the DRV8825 motor controller and the Huzzah32 which hosts the EP32 SOC. Details about these child PCBs can be found <a href="https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components">here</a>. Please refer to the <a href="https://github.com/va3wam/TWIPe/blob/master/doc/SB7D-power-wiring-2.pdf">wiring diagram</a> to connect the battery power board and main board. The main PCB comes with a power monitoring circuit based on a MOSFET taking an analog reading from a voltage divider circuit. - I believe MOSFETs work opposite to transistors - set "gate" HIGH to disable, LOW to enable
 - so, in setup(), initialize MOSFET to disabled state by
 // turn OFF voltage divider connection to battery  
     digitalWrite(gp_MOSFET_ENA,HIGH); 
@@ -31,6 +28,10 @@ When writing code for the TWIPe robot it is handy to know the use of each of the
 
 // and then turn off MOSFET until next reading  
       digitalWrite(gp_MOSFET_ENA,HIGH);     
+
+<br><br>
+<h2>Huzzah32 Pin-out</h2>
+When writing code for the TWIPe robot it is handy to know the use of each of the pins of the ESP32. You can find that information <a href="https://github.com/va3wam/TWIPe/blob/master/doc/sb7D-pinouts-CPU.pdf">here</a>. 
 
 <h2>Testing Circuit</h2>
 To test the PCB please load <a href="https://github.com/va3wam/TWIPeTest">this</a> code into the robot and use the console to see the results of the canned tests.
