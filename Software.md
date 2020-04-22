@@ -18,7 +18,7 @@ This project complies with VA3WAM standards so high level information about the 
 The main functional features of the TWIPe robot are balancing and wifi communication 
 
 <h2>Balancing</h2>
-TWIPe uses PID to balance using data from an IMU to drive stepper motors. You can read about different balancing methods as well as the orientation of the IMU for this robot [here](./Balancing-Methods.md).
+TWIPe uses PID to balance using data from an IMU to drive stepper motors. You can read about different balancing methods as well as the orientation of the IMU for this robot <a href="./Balancing-Methods.md">here</a>.
 
 <h2>WiFi Communication</h2>
 TWIPe uses bidirectional MQTT QOS1 over WiFi to send telemetry and configuration data as well as to recieve remote commands. 
