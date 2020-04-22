@@ -10,8 +10,6 @@ This project complies with VA3WAM standards so high level information about the 
 <li><a href="https://github.com/va3wam/va3wam.github.io/wiki/Software-Languages-&-Tools">Languages and Tools</a></li>
 <li><a href="https://github.com/va3wam/va3wam.github.io/wiki/Software-Coding-Standards">Coding Standards</a></li>
 <li><a href="https://github.com/va3wam/va3wam.github.io/wiki/Software-Version-Control">Software Version Control</a></li>
-<li><a href=""></a></li>
-<li><a href=""></a></li>
 </ul>
 
 <h1>Features</h1>
