@@ -26,6 +26,6 @@ This thesis seems to use concepts from links above, see <a href="https://scholar
 
 <h2>Balancing Axis</h2>
 The TWIPe robot has an MPU6050 IMU inside it that it uses to determine its orientation in space. The following diagram illustrates this orientation.
-<img src="./doc/SB7D-IMU-directions.jpg" alt="Orientation" width="800" height="500">
+<img src="./img/SB7D-IMU-directions.jpg" alt="Orientation" width="800" height="500">
 </p>
 </html>
