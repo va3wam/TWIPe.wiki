@@ -25,7 +25,7 @@ This thesis seems to use concepts from links above, see <a href="https://scholar
 <b>Note that this paper advocates using LQR vs PID as a controller approach, something that we have chatted about in the past, and which is discussed <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.545.6096&rep=rep1&type=pdf">here</a></b>
 
 <h2>Balancing Axis</h2>
-The TWIPe robot has an MPU6050 IMU inside it that it uses to determine its orientation in space. The following diagram illustrates this orientation. <b>Note - this diagram is not correct. The robot's leaning happens around the X (roll) axis. Turning left and right is tracked with the Z (yaw) axis</b>
+The TWIPe robot has an MPU6050 IMU inside it that it uses to determine its orientation in space. The following diagram illustrates this orientation. <b>Note - this diagram is not correct. The robots leaning happens around the X (roll) axis. Turning left and right is tracked with the Z (yaw) axis</b>. When the robot is laying on its front the IMU reads 0 degrees. When the robot is standing straight upright the IMU reads 90 degrees. When the robot is layng on its back the IMU reads 180 degrees.
 <img src="./img/SB7D-IMU-directions.jpg" alt="Orientation" width="800" height="500">
 </p>
 </html>
