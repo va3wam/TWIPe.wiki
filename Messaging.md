@@ -4,6 +4,109 @@
         <p>
         This page discusses the messaging protocol used for the TWIPIe robot.
         </p>
-        <p>Activity</p></td><td style="text-align:left;width:42.88mm; " class="ce75"><p>DataFlow</p></td><td style="text-align:left;width:57.03mm; " class="ce82"><p>MQTT Topic Name</p></td><td style="text-align:left;width:40.89mm; " class="ce85"><p>Payload</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:57.03mm; " class="ce83">&nbsp;</td><td style="text-align:left;width:40.89mm; " class="ce86">&nbsp;</td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72"><p>Balancing</p></td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Telemetry</p></td><td style="text-align:left;width:57.03mm; " class="ce78"><p>balancing/telemetry</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>&lt;var1,var2...&gt;</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Set Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce84"><p>commands</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>setVar,&lt;name&gt;,&lt;value&gt;</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Get Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce84"><p>commands</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>getBalParms</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Reply Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce78"><p>balancing/replyControlParams</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>&lt;var1,var2...&gt;</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:57.03mm; " class="ce78">&nbsp;</td><td style="text-align:left;width:40.89mm; " class="ce86">&nbsp;</td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72"><p>Navigation</p></td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Telemetry</p></td><td style="text-align:left;width:57.03mm; " class="ce78"><p>navigation/telemetry</p></td><td style="text-align:left;width:40.89mm; " class="ce86">&nbsp;</td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Set Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce84"><p>commands</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>setVar,&lt;name&gt;,&lt;value&gt;</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Get Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce84"><p>commands</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>getNavParms</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Reply Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce78"><p><span class="T2">navigation</span>/replyControlParams</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>&lt;var1,var2...&gt;</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:57.03mm; " class="ce78">&nbsp;</td><td style="text-align:left;width:40.89mm; " class="ce86">&nbsp;</td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72"><p>Health</p></td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Telemetry</p></td><td style="text-align:left;width:57.03mm; " class="ce78"><p>health/telemetry</p></td><td style="text-align:left;width:40.89mm; " class="ce86">&nbsp;</td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Set Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce84"><p>commands</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>setVar,&lt;name&gt;,&lt;value&gt;</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Get Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce84"><p>commands</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>getHthParms</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Reply Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce78"><p><span class="T2">health</span>/replyControlParams</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>&lt;var1,var2...&gt;</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:57.03mm; " class="ce78">&nbsp;</td><td style="text-align:left;width:40.89mm; " class="ce86">&nbsp;</td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72"><p>Configuration</p></td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Set Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce84"><p>commands</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>setVar,&lt;name&gt;,&lt;value&gt;</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Get Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce84"><p>commands</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>getCfgParms</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72"><p>Reply Control Params</p></td><td style="text-align:left;width:57.03mm; " class="ce78"><p><span class="T2">configuration</span>/replyControlParams</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>&lt;var1,var2...&gt;</p></td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:42.88mm; " class="ce72">&nbsp;</td><td style="text-align:left;width:57.03mm; " class="ce78">&nbsp;</td><td style="text-align:left;width:40.89mm; " class="ce86">&nbsp;</td></tr><tr class="ro3"><td style="text-align:left;width:43.76mm; " class="ce72"><p>Spreadsheet support</p></td><td style="text-align:left;width:42.88mm; " class="ce72"><p>comment records</p></td><td style="text-align:left;width:57.03mm; " class="ce78"><p>spreadsheet/comment</p></td><td style="text-align:left;width:40.89mm; " class="ce87"><p>&lt;var1,var2...&gt;</p>        
+        <table>
+            <tr>
+                <th>Activity</th>
+                <th>DataFlow</th>
+                <th>MQTT Topic Name</th>
+                <th>Payload</th>
+            </tr>
+            <tr>
+                <td>Balancing</td>
+                <td>Telemetry</td>
+                <td>balancing/telemetry</td>
+                <td>&lt;var1,var2...&gt;</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>Set Control Params</td>
+                <td>commands</td>
+                <td>setVar,&lt;name&gt;,&lt;value&gt;</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>Get Control Params</td>
+                <td>commands</td>
+                <td>getBalParms</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>Reply Control Params</td>
+                <td>balancing/replyControlParams</td>
+                <td>&lt;var1,var2...&gt;</td>
+            </tr>
+            <tr>
+                <td>Navigation</td>
+                <td>Telemetry</td>
+                <td>navigation/telemetry</td>
+                <td>&lt;var1,var2...&gt;</td>
+            </tr>
+            <tr>    
+                <td>&nbsp;</td>
+                <td>Set Control Params</td>
+                <td>commands</td>
+                <td>setVar,&lt;name&gt;,&lt;value&gt;</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>Get Control Params</td>
+                <td>commands</td>
+                <td>getNavParms</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>Reply Control Params</td>
+                <td>navigation/replyControlParams</td>
+                <td>&lt;var1,var2...&gt;</td>
+            </tr>
+            <tr>
+                <td>Health</td>
+                <td>Telemetry</td>
+                <td>health/telemetry</td>
+                <td>&lt;var1,var2...&gt;</td>
+            </tr>
+            <tr>    
+                <td>&nbsp;</td>
+                <td>Set Control Params</td>
+                <td>commands</td>
+                <td>setVar,&lt;name&gt;,&lt;value&gt;</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>Get Control Params</td>
+                <td>commands</td>
+                <td>getNavParms</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>Reply Control Params</td>
+                <td>health/replyControlParams</td>
+                <td>&lt;var1,var2...&gt;</td>
+            </tr>
+            <tr>
+                <td>Configuration</td>
+                <td>Set Control Params</td>
+                <td>commands</td>
+                <td>setVar,&lt;name&gt;,&lt;value&gt;</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>Get Control Params</td>
+                <td>commands</td>
+                <td>getCfgParms</td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+                <td>Reply Control Params</td>
+                <td>configuration/replyControlParams</td>
+                <td>&lt;var1,var2...&gt;</td>
+            </tr>
+            <tr>
+                <td>Spreadsheet Support</td>
+                <td>comment records</td>
+                <td>spreadsheet/comment</td>
+                <td>&lt;var1,var2...&gt;</td>
+            </tr>
+        </table>
     </body>
 </html>
