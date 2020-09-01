@@ -75,7 +75,7 @@
                 <td>&nbsp;</td>
                 <td>Get Control Params</td>
                 <td>commands</td>
-                <td>getNavParms</td>
+                <td>getHthParms</td>
             </tr>
             <tr>
                 <td>&nbsp;</td>
