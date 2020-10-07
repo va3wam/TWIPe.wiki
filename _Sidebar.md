@@ -12,6 +12,7 @@
         <li><a href="https://github.com/va3wam/TWIPe/wiki/Messaging">Messaging</a></li>
         <li><a href="https://github.com/va3wam/TWIPe/wiki/Circuitry">Circuitry</a></li>
         <li><a href="https://github.com/va3wam/TWIPe/wiki/History">History</a></li>
+        <li><a href="https://github.com/va3wam/TWIPe/wiki/History">GitHub Cheatsheet</a></li>
     </ul>
 </body>
 </html> 
