@@ -9,6 +9,7 @@ This page discussed different balancing methods that can be used for a TWIP robo
     <li>PID control</li> 
     <li>Linear-Quadratic Regulator (LQR)</li> 
     <li>Slide Mode Control (SMC).</li>
+    <li><a href="https://en.wikipedia.org/wiki/State-space_representation">State Space Representation</a></li>
 </ol>
 
 <h2>Our Approach</h2>
