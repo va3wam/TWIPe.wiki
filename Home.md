@@ -64,4 +64,9 @@ The front panel features four coloured buttons and a <a href="https://en.wikiped
 </tr>
 </table>
 </p>
+<h2>Voltage Settings</h2>
+<ol>
+<li>Motor power is 12VDC</li>
+<li>DVR8825 vref setting is 0.85VDC</li>
+</ol>
 </html>
