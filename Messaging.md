@@ -46,6 +46,6 @@ The following table shows all of the supported commands that you can send to the
 Activity            | DataFlow                | MQTT Topic Name     | Payload
 :-------------------|:------------------------|:--------------------|:----------------
 Balancing           | Telemetry               | balancing/telemetry | var1,var2 etc...
-                    | Set control paramaters  | commands            | setvar,name,value
-                    | Get control parameters  | commands            | getBalParms
+Operator Control    | Set control paramaters  | commands            | setvar,name,value
+Operator Control    | Get control parameters  | commands            | getBalParms
 Spreadsheet Support | comment records         | spreadsheet/comment | var1,var2...
