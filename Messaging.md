@@ -4,6 +4,12 @@
         <p>
         This page discusses the messaging protocol used for the TWIPIe robot.
         </p>
+        <h2>Messaging Infrastructure</h2>
+        Twipe subscribes to the topic tree twipeMAC/commands of an MQTT broker (where MAC is the MAC address of the
+        WiFi radio in the robot. It receives all incoming messages and parses them. If it recognizes the command
+        it acts on it. If it does not recognize the command it ignores it. 
+        <h2>Supported Commands</h2>
+        The following table shows all of the supported commands that you can send to the Twipe robot.
         <table>
             <tr>
                 <th>Activity</th>
