@@ -2,9 +2,26 @@
 This page discusses the messaging protocol used for the TWIPIe robot.
 
 ## Messaging Infrastructure
+Twipe uses an MQTT pub/sub model for communicating to the outside world via a 2.4GHz wifi link. You will require an MQTT client in order to monitor and control the Twipe robot.
+
+### MQTT Subscribe
 Twipe subscribes to the topic tree twipeMAC/commands of an MQTT broker (where MAC is the MAC address of the
 WiFi radio in the robot). It receives all incoming messages and parses them. If it recognizes the command
 it acts on it. If it does not recognize the command it ignores it. 
+
+###  MQTT Publish
+Twipe publishes to a number of topics on the MQTT broker to provide information about its operating conditions. ```Twipe,<macaddress>/<topic>```, where the mac address comes from the hardware address assigned to the WIFi radio of the ESP32 SOC in the robot. The table below lists each topic that Twipe publishes to.
+
+Topic Tree                   | Use
+:----------------------------|:-----------------------------------------------------------
+/balTel                      | outgoing balancing telemetry topic
+/balCtl                      | outgoing reply to request to get balancing control params
+/navTel                      | outgoing navigation telemetry topic
+/navCtl                      | outgoing reply to request to get navigation control params
+/hthTel                      | outgoing health telemetry topic
+/hthCtl                      | outgoing reply to request to get health control params
+/cfgCtl                      | outgoing reply to request to get configuration control params
+/shtCom                      | outgoing spreadsheet comment topic
 
 ## Twipe Command Console
 You can use a generic MQTT client such as MQTTfx to monitor and configure Twipe remotely. Alternatively you 
@@ -45,7 +62,6 @@ The following table shows all of the supported commands that you can send to the
 be directed to the topic tree ```Twipe,<macaddress>/commands```, where the mac address comes from the hardware address assigned to the WIFi radio of the ESP32 SOC in the robot. The MAC address is displayed in the robots left 
 OLED if you need to know what it is. Details regarding what each balance command does is provided in the Balance Telemetry section.
  
-
 Command                      | Purpose
 :----------------------------|:-----------------------------------------------------------
 setvar,balance.pidigain,x    | Balancing configuration. PID tuning. 
@@ -65,7 +81,7 @@ setvar,baltelmqtt            | Turn on balance telemetry and direct it to the MQ
 getbalvar                    | Causes Twipe to send the value of all variables associated with balancing. See Balance Telemetry section for details.
 geththvar                    | Not fully implemented yet. Causes Twipe to send the message ```no health control variables currently implemented``` to the /hthCtl broker topic tree. 
 geththtel                    | Causes Twipe to send the value of all health related variables. See Health Telemetry section for details.
-MOTOR
+motor                        | Used to bench test the robots drive motors. See Motor Bench Test section for full details.
 
 ## Balance Telemetry
 Twipe can generate real time balance telemetry data. Generation of this data can be turned on or off as well as directed to the local console or to an MQTT broker at run time via an MQTT _setvar_ command. The telemetry data
@@ -104,3 +120,5 @@ unknownCmd          | Number of unrecognized commands received
 leftDrvFault        | Number of fault signals sent from left motor driver
 rightDrvFault       | Number of fault signals sent from right motor driver
 
+## Motor Bench Test
+Takes the form ```motor,L,R``` where L is the speed of the left motor and R is the speed
