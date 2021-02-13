@@ -15,11 +15,11 @@ Twipe publishes to a number of topics on the MQTT broker to provide information 
 
 Topic Tree                   | Use
 :----------------------------|:-----------------------------------------------------------
-/balTel                      | Outgoing balancing telemetry topic. The command ```setvar,baltelmqtt``` causes these messages to be issued.
-/balCtl                      | Outgoing reply to request to get balancing control params.
+/balTel                      | Outgoing balancing telemetry topic. The command ```setvar,baltelmqtt``` causes these messages to be issued ten times per second. The  command getbalvar  causes the data to be sent once only. See the Balance Telemetry section for details.
+/balCtl                      | Outgoing reply to request to get balancing control params via the command ```getbalvar```. See Balance Control section for details.
 /navTel                      | Not implemented. Outgoing navigation telemetry topic.
 /navCtl                      | Not implemented. outgoing reply to request to get navigation control params.
-/hthTel                      | Outgoing health telemetry topic.
+/hthTel                      | Outgoing health telemetry topic. See Health Telemetry section for details.
 /hthCtl                      | Outgoing reply to request to get health control params.
 /cfgCtl                      | Not implemented. Outgoing reply to request to get configuration control params.
 /shtCom                      | Outgoing spreadsheet comment topic.
@@ -78,15 +78,14 @@ setvar,balance.activeAngle,x | Balancing configuration.
 setvar,balance.tmrIMU,x      | Balancing configuration.
 setvar,balteloff             | Turn off balance telemetry.
 setvar,baltelcon             | Turn on balance telemetry and direct it to the local console. You must have a USB console connected to the robot and use a terminal window to see the data.
-setvar,baltelmqtt            | Turn on balance telemetry and direct it to the MQTT broker.
+setvar,baltelmqtt            | Turn on balance telemetry and direct it to the MQTT broker. Sends ten times a second until turned off. See Balance Telemetry section for details. 
 getbalvar                    | Causes Twipe to send the value of all variables associated with balancing. This is the same data sent out when you issue the default command ```setvar,baltelmqtt```. See Balance Telemetry section for details. This command only makes sense to use if you have turned off MQTT telemetry data.
-geththvar                    | Not fully implemented yet. Causes Twipe to send the message ```no health control variables currently implemented``` to the /hthCtl broker topic tree. 
+geththvar                    | Not fully implemented yet. Causes Twipe to send the message ```no health control variables currently implemented``` to the /hthCtl broker topic tree. Eventually will list values related to the the robots health. 
 geththtel                    | Causes Twipe to send the value of all health related variables. See Health Telemetry section for details.
 motor                        | Used to bench test the robots drive motors. See Motor Bench Test section for full details.
 
-## Balance Telemetry
-Twipe can generate real time balance telemetry data. Generation of this data can be turned on or off as well as directed to the local console or to an MQTT broker at run time via an MQTT _setvar_ command. The telemetry data
-is a single comma delimited message with no spaces around the commas. The following table shows what information 
+## Balance Configuration
+If you issue the command ```getbalvar``` then a list of configuration variable values pertaining to the robot balancing algorithm gets sent to the ```/balTel``` topic tree. The configuration data is a single comma delimited message with no spaces around the commas. The following table shows what information 
 the message contains.
 
 Parameter           | Meaning
@@ -102,6 +101,29 @@ smoother            | Not presently used
 targetAngle         | The angle where the robot is neutrally balanced standing upright.
 activeAngle         | The number of degrees away from the targetAngle when the robot will not drive its motors because it considers itself still standing upright. This is used to prevent continual nervous twitching when the robot is just standing still. 
 tmrIMU              | Number of milliseconds between robot's attempts to get new DMP data from its IMU. 
+
+## Balance Telemetry
+Twipe can generate real time balance telemetry data. Generation of this data can be turned on or off as well as directed to the local console or to an MQTT broker at run time. If you use the command ```setvar,balTelMQTT,1``` then telemetry data and some balance configuration variable values are sent to the ```/balTel``` topic tree ten times a second. The telemetry data is a single comma delimited message with no spaces around the commas. The following table shows what information the message contains.
+
+Parameter           | Meaning
+:-------------------|:-------------------------------------------------------------------------------------------
+millis              | Time stamp in milliseconds since boot up when message was generated according to the robot 
+tm_IMUdelta         | Details go here
+tm_readFIFO         | Details go here
+tm_dmpGet           | Details go here
+tm_allReadIMU       | Details go here
+tm_OldbalByAng      | Details go here
+balance.tilt        | Details go here
+balance.angleErr    | Details go here
+balance.pidRaw      | Details go here
+balance.pid         | Details go here
+balance.pidISum     | Details go here
+balance.pidDSlope   | Details go here
+balance.motorTicks  | Details go here
+flagsInHex          | Details go here
+tm_ROLEDtime        | Details go here
+tm_MQpubCnt         | Details go here
+tm_uMDtime          | Details go here
 
 ## Health Telemetry
 Twipe can generate real time health telemetry data. These messages are only sent out in response to a request sent via the MQTT broker in the form of the ```geththtel``` command. Responses are sent the the MQTT broker topic ```Twipe,<macaddress>/hthTel```, where the mac address comes from the hardware address assigned to the WiFi radio of the ESP32 SOC in the robot. The MAC address is displayed in the robots left OLED if you need to know what it is. 
