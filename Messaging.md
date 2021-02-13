@@ -1,6 +1,6 @@
 ![MQTT messaging](./img/MQTT.jpg)
 
-This page discusses the messaging protocol used for the TWIPIe robot.
+This page discusses the messaging protocol used for the Twipe robot.
 
 ## Messaging Infrastructure
 Twipe uses an MQTT pub/sub model for communicating to the outside world via a 2.4GHz wifi link. You will require an MQTT client in order to monitor and control the Twipe robot.
