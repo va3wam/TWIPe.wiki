@@ -1,4 +1,5 @@
 ![MQTT messaging](./img/MQTT.jpg)
+
 This page discusses the messaging protocol used for the TWIPIe robot.
 
 ## Messaging Infrastructure
