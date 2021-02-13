@@ -48,22 +48,22 @@ OLED if you need to know what it is. Details regarding what each balance command
 
 Command                      | Purpose
 :----------------------------|:-----------------------------------------------------------
-setvar,balance.pidigain,x    |: Balancing configuration. PID tuning. 
-setvar,balance.pidicount,x   |: Balancing configuration. PID tuning.
-setvar,balance.pidpgain,x    |: Balancing configuration. PID tuning.
-setvar,balance.pidpgain,x    |: Balancing configuration. PID tuning.
-setvar,balance.piddgain,x    |: Balancing configuration. PID tuning.
-setvar,balance.slowticks,x   |: Balancing configuration. Motor speed control.
-setvar,balance.fastticks,x   |: Balancing configuration. Motor speed control.
-setvar,balance.smoother,x    |: Balancing configuration. PID tuning.
-setvar,balance.targetAngle,x |: Balancing configuration.
-setvar,balance.activeAngle,x |: Balancing configuration.
-setvar,balance.tmrIMU,x      |: Balancing configuration.
-setvar,balteloff             |: Turn off balance telemetry.
-setvar,baltelcon             |: Turn on balance telemetry and direct it to the local console. You must have a USB console connected to the robot and use a terminal window to see the data.
-setvar,baltelmqtt            |: Turn on balance telemetry and direct it to the MQTT broker.
-getbalvar                    |: Causes Twipe to send the value of all variables associated with balancing. See Balance Telemetry section for details.
-geththvar                    |: Causes Twipe to send the value of all health related variables. See Health Telemetry section for details. 
+setvar,balance.pidigain,x    | Balancing configuration. PID tuning. 
+setvar,balance.pidicount,x   | Balancing configuration. PID tuning.
+setvar,balance.pidpgain,x    | Balancing configuration. PID tuning.
+setvar,balance.pidpgain,x    | Balancing configuration. PID tuning.
+setvar,balance.piddgain,x    | Balancing configuration. PID tuning.
+setvar,balance.slowticks,x   | Balancing configuration. Motor speed control.
+setvar,balance.fastticks,x   | Balancing configuration. Motor speed control.
+setvar,balance.smoother,x    | Balancing configuration. PID tuning.
+setvar,balance.targetAngle,x | Balancing configuration.
+setvar,balance.activeAngle,x | Balancing configuration.
+setvar,balance.tmrIMU,x      | Balancing configuration.
+setvar,balteloff             | Turn off balance telemetry.
+setvar,baltelcon             | Turn on balance telemetry and direct it to the local console. You must have a USB console connected to the robot and use a terminal window to see the data.
+setvar,baltelmqtt            | Turn on balance telemetry and direct it to the MQTT broker.
+getbalvar                    | Causes Twipe to send the value of all variables associated with balancing. See Balance Telemetry section for details.
+geththvar                    | Causes Twipe to send the value of all health related variables. See Health Telemetry section for details. 
 GETHTHTEL
 MOTOR
 
@@ -74,17 +74,17 @@ the message contains.
 
 Parameter           | Meaning
 :-------------------|:-------------------------------------------------------------------------------------------
-millis              |: Time stamp in milliseconds since boot up when message was generated according to the robot 
-pGain               |: The proportional variable value used in the PID tuning equation
-iGain               |: The intergral variable value used in the PID tuning equation
-iCount              |: The number of iGain values used to generate an average
-dGain               |: The derivative variable value used in the PID tuning equation
-slowTicks           |: The shortest delay between driver stepper motor pulses (the fastest speed)
-fastTicks           |: The longest delay between driver stepper motor pulses (the slowest speed)
-smoother            |: Not presently used
-targetAngle         |: The angle where the robot is neutrally balanced standing upright.
-activeAngle         |: The number of degrees away from the targetAngle when the robot will not drive its motors because it considers itself still standing upright. This is used to prevent continual nervous twitching when the robot is just standing still. 
-tmrIMU              |: Number of milliseconds between robot's attempts to get new DMP data from its IMU. 
+millis              | Time stamp in milliseconds since boot up when message was generated according to the robot 
+pGain               | The proportional variable value used in the PID tuning equation
+iGain               | The intergral variable value used in the PID tuning equation
+iCount              | The number of iGain values used to generate an average
+dGain               | The derivative variable value used in the PID tuning equation
+slowTicks           | The shortest delay between driver stepper motor pulses (the fastest speed)
+fastTicks           | The longest delay between driver stepper motor pulses (the slowest speed)
+smoother            | Not presently used
+targetAngle         | The angle where the robot is neutrally balanced standing upright.
+activeAngle         | The number of degrees away from the targetAngle when the robot will not drive its motors because it considers itself still standing upright. This is used to prevent continual nervous twitching when the robot is just standing still. 
+tmrIMU              | Number of milliseconds between robot's attempts to get new DMP data from its IMU. 
 
 ## Health Telemetry
 Twipe can generate real time health telemetry data. These messages are only sent out in response to a request sent via the MQTT broker in the form of the ```geththtel``` command. Responses are sent the the MQTT broker topic ```Twipe,<macaddress>/hthTel```, where the mac address comes from the hardware address assigned to the WIFi radio of the ESP32 SOC in the robot. The MAC address is displayed in the robots left OLED if you need to know what it is. 
@@ -93,14 +93,14 @@ In response to this command the robot sends a single comma delimited message wit
 
 Parameter           | Meaning
 :-------------------|:-------------------------------------------------------------------------------------------
-millis              |: Time stamp in milliseconds since boot up when message was generated according to the robot 
-wifiConn            |: Number of attempts made to connect to the wifi access point 
-wifiDrop            |: Number of times a connection to the access point dropped
-mqttCon             |: Number of attempts made to connect to the MQTT broker
-mqttDrop            |: Number of times a connection to the MQTT broker dropped
-fifoPresent         |: Number of times DMP data was requested from the IMU and was available as expected
-fifoMissing         |: Number of times DMP data was requested from the IMU but was not available as expected
-unknownCmd          |: Number of unrecognized commands received
-leftDrvFault        |: Number of fault signals sent from left motor driver
-rightDrvFault       |: Number of fault signals sent from right motor driver
+millis              | Time stamp in milliseconds since boot up when message was generated according to the robot 
+wifiConn            | Number of attempts made to connect to the wifi access point 
+wifiDrop            | Number of times a connection to the access point dropped
+mqttCon             | Number of attempts made to connect to the MQTT broker
+mqttDrop            | Number of times a connection to the MQTT broker dropped
+fifoPresent         | Number of times DMP data was requested from the IMU and was available as expected
+fifoMissing         | Number of times DMP data was requested from the IMU but was not available as expected
+unknownCmd          | Number of unrecognized commands received
+leftDrvFault        | Number of fault signals sent from left motor driver
+rightDrvFault       | Number of fault signals sent from right motor driver
 
