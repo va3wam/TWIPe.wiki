@@ -78,7 +78,7 @@ setvar,balance.tmrIMU,x      | Balancing configuration.
 setvar,balteloff             | Turn off balance telemetry.
 setvar,baltelcon             | Turn on balance telemetry and direct it to the local console. You must have a USB console connected to the robot and use a terminal window to see the data.
 setvar,baltelmqtt            | Turn on balance telemetry and direct it to the MQTT broker.
-getbalvar                    | Causes Twipe to send the value of all variables associated with balancing. See Balance Telemetry section for details.
+getbalvar                    | Causes Twipe to send the value of all variables associated with balancing. THis is the same data sent out when you issue the default command ```setvar,baltelmqtt```. See Balance Telemetry section for details. This command only makes sense to use if you have turned off MQTT telemetry data.
 geththvar                    | Not fully implemented yet. Causes Twipe to send the message ```no health control variables currently implemented``` to the /hthCtl broker topic tree. 
 geththtel                    | Causes Twipe to send the value of all health related variables. See Health Telemetry section for details.
 motor                        | Used to bench test the robots drive motors. See Motor Bench Test section for full details.
