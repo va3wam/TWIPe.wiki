@@ -14,14 +14,14 @@ Twipe publishes to a number of topics on the MQTT broker to provide information 
 
 Topic Tree                   | Use
 :----------------------------|:-----------------------------------------------------------
-/balTel                      | outgoing balancing telemetry topic
-/balCtl                      | outgoing reply to request to get balancing control params
-/navTel                      | outgoing navigation telemetry topic
-/navCtl                      | outgoing reply to request to get navigation control params
-/hthTel                      | outgoing health telemetry topic
-/hthCtl                      | outgoing reply to request to get health control params
-/cfgCtl                      | outgoing reply to request to get configuration control params
-/shtCom                      | outgoing spreadsheet comment topic
+/balTel                      | outgoing balancing telemetry topic.
+/balCtl                      | outgoing reply to request to get balancing control params.
+/navTel                      | outgoing navigation telemetry topic.
+/navCtl                      | outgoing reply to request to get navigation control params.
+/hthTel                      | outgoing health telemetry topic.
+/hthCtl                      | outgoing reply to request to get health control params.
+/cfgCtl                      | outgoing reply to request to get configuration control params.
+/shtCom                      | outgoing spreadsheet comment topic.
 
 ## Twipe Command Console
 You can use a generic MQTT client such as MQTTfx to monitor and configure Twipe remotely. Alternatively you 
