@@ -14,7 +14,7 @@ Twipe publishes to a number of topics on the MQTT broker to provide information 
 
 Topic Tree                   | Use
 :----------------------------|:-----------------------------------------------------------
-/balTel                      | Outgoing balancing telemetry topic.
+/balTel                      | Outgoing balancing telemetry topic. The command ```setvar,baltelmqtt``` causes these messages to be issued.
 /balCtl                      | Outgoing reply to request to get balancing control params.
 /navTel                      | Not implemented. Outgoing navigation telemetry topic.
 /navCtl                      | Not implemented. outgoing reply to request to get navigation control params.
