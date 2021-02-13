@@ -103,7 +103,7 @@ activeAngle         | The number of degrees away from the targetAngle when the r
 tmrIMU              | Number of milliseconds between robot's attempts to get new DMP data from its IMU. 
 
 ## Health Telemetry
-Twipe can generate real time health telemetry data. These messages are only sent out in response to a request sent via the MQTT broker in the form of the ```geththtel``` command. Responses are sent the the MQTT broker topic ```Twipe,<macaddress>/hthTel```, where the mac address comes from the hardware address assigned to the WIFi radio of the ESP32 SOC in the robot. The MAC address is displayed in the robots left OLED if you need to know what it is. 
+Twipe can generate real time health telemetry data. These messages are only sent out in response to a request sent via the MQTT broker in the form of the ```geththtel``` command. Responses are sent the the MQTT broker topic ```Twipe,<macaddress>/hthTel```, where the mac address comes from the hardware address assigned to the WiFi radio of the ESP32 SOC in the robot. The MAC address is displayed in the robots left OLED if you need to know what it is. 
 
 In response to this command the robot sends a single comma delimited message with no spaces around the commas. The following table shows what information the message contains.
 
