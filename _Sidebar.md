@@ -1,6 +1,6 @@
 <html>
     <body>
-       <a href=mailto:va3wam@gmail.com">email</a> |
+       <a href=mailto:va3wam@gmail.com"><i class="fa fa-envelope-square" aria-hidden="true"></i></a> |
        <a href="https://va3wam.github.io/">Website</a> |
        <h2>Robot Details</h2>
        <ul>
