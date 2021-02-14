@@ -150,4 +150,14 @@ rightDrvFault       | Number of fault signals sent from right motor driver
 Takes the form ```motor,L,R``` where L is the speed of the left motor and R is the speed of the right motor. TO use this command make sure that the robot is on its back and the amber button is pressed in. This command is intended to be used to do speed and torque testing on the motors.
 
 ## Spreadsheet Support
-If you would like to do some analysis of the balance telemetry data without using the command console app then you can cut and paste raw telemetry data into a spreadsheet. To help with this there is an example Libre Office Calc Spreadsheet located in the /doc/balanceTelemetry directory of the Twipe repository. Subscribe to '#' on the MQTT broker then stand the robot up in order to start capturing data. By way of example, if you are usng Mosquitto as your broker then you can SSH into the host server and issue the command ``` mosquitto_sub -v -t '#' ``` to capture the data. When Twipe passes 30 degrees when you stand him up he issues formatted headers to the /shtCom topic tree. When you are selecting the data to copy from your terminal session be sure to include these headings. Instructions on how to use the spreadsheet are provided in the Instructions tab. 
+If you would like to do some analysis of the balance telemetry data without using the command console app then you can cut and paste raw telemetry data into a spreadsheet. To help with this there is an example Libre Office Calc Spreadsheet located in the /doc/balanceTelemetry directory of the Twipe repository. Subscribe to '#' on the MQTT broker then stand the robot up in order to start capturing data. By way of example, if you are usng Mosquitto as your broker then you can SSH into the host server and issue the command ``` mosquitto_sub -v -t '#' ``` to capture the data. 
+
+As Twipe passes through 30 degrees while you are standing him up he issues the following information:
+```
+/hthEvt 2255751,0,0,test-event
+/shtCom 2255755,PGain,IGain,ICnt,DGain,slow Tks,fast Tks,smooth,tmrIMU,trgt ang,act ang,QOS
+/shtCom 2255757,5.00,5.00,17,0.00,800,300,0.00,12,0.00,1.00,1
+/shtCom 2255757,IMUdelta,readFIFO,dmpGet,AllReadIMU,OldbalByAng,tilt,angErr,raw pid,pid,Isum,Dslope,MotorInt,runflags,R.O.time,MQpubCnt,uMDtime
+```
+
+When you are selecting the data to copy from your terminal session be sure to include the lines sent to the the /shtCom topic tree as the spreadsheet expects this in the raw data. Instructions on how to use the spreadsheet are provided in the Instructions tab. 
