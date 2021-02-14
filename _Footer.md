@@ -1,1 +1,1 @@
-[<img src="https://www.flaticon.com/free-icon/youtube_733590">](mailto:va3wam@gmail.com)  |  [va3wam Pages](https://va3wam.github.io/)  |  [github Glossary](https://help.github.com/en/github/getting-started-with-github/github-glossary) 
+[email](mailto:va3wam@gmail.com)  |  [Website](https://va3wam.github.io/)   
