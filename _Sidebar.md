@@ -1,6 +1,7 @@
 <html>
     <body>
-       <a href=mailto:va3wam@gmail.com"><i class="fa fa-envelope-square" aria-hidden="true"></i></a> |
+       <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
+       <a href=mailto:va3wam@gmail.com"><i class="fa fa-envelope-square fa-5x"></i></a> |
        <a href="https://va3wam.github.io/">Website</a> |
        <h2>Robot Details</h2>
        <ul>
