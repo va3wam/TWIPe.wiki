@@ -20,7 +20,7 @@ Topic Tree                   | Use
 /navTel                      | Not implemented. Outgoing navigation telemetry topic.
 /navCtl                      | Not implemented. outgoing reply to request to get navigation control params.
 /hthTel                      | Outgoing health telemetry topic. See Health Telemetry section for details.
-/hthCtl                      | Outgoing reply to request to get health control params.
+/hthCtl                      | Outgoing reply to request to get health control params. See Health Configuration section for details.
 /cfgCtl                      | Not implemented. Outgoing reply to request to get configuration control params.
 /shtCom                      | Outgoing spreadsheet comment topic. See spreadsheet support section for details.
 
@@ -80,7 +80,7 @@ setvar,balteloff             | Turn off balance telemetry.
 setvar,baltelcon             | Turn on balance telemetry and direct it to the local console. You must have a USB console connected to the robot and use a terminal window to see the data.
 setvar,baltelmqtt            | Turn on balance telemetry and direct it to the MQTT broker. Sends ten times a second until turned off. See Balance Telemetry section for details. 
 getbalvar                    | Causes Twipe to send the value of all variables associated with balancing. This is the same data sent out when you issue the default command ```setvar,baltelmqtt```. See Balance Telemetry section for details. This command only makes sense to use if you have turned off MQTT telemetry data.
-geththvar                    | Not fully implemented yet. Causes Twipe to send the message ```no health control variables currently implemented``` to the /hthCtl broker topic tree. Eventually will list values related to the the robots health. 
+geththvar                    | Not fully implemented yet. Causes Twipe to send the message ```no health control variables currently implemented``` to the /hthCtl broker topic tree. Eventually will list values related to the the robots health. See Health Configuration section for fulll details.
 geththtel                    | Causes Twipe to send the value of all health related variables. See Health Telemetry section for details.
 motor                        | Used to bench test the robots drive motors. See Motor Bench Test section for full details.
 
@@ -110,38 +110,23 @@ Parameter           | Meaning
 millis              | Time stamp in milliseconds since boot up when message was generated according to the robot 
 tm_IMUdelta         | Time (millis) between goIMU() calls.
 tm_readFIFO         | How long it took to get the last DMP data packet from the IMU
-tm_dmpGet           | Details go here
-tm_allReadIMU       | Details go here
-tm_OldbalByAng      | Details go here
-balance.tilt        | Details go here
-balance.angleErr    | Details go here
-balance.pidRaw      | Details go here
-balance.pid         | Details go here
-balance.pidISum     | Details go here
-balance.pidDSlope   | Details go here
-balance.motorTicks  | Details go here
-flagsInHex          | Details go here
-tm_ROLEDtime        | Details go here
-tm_MQpubCnt         | Details go here
-tm_uMDtime          | Details go here
+tm_dmpGet           | How long the dmpGet* call took
+tm_allReadIMU       | How long the readIMU call took
+tm_OldbalByAng      | How long the PREVIOUS balanceByAngle call took
+balance.tilt        | Forward/backward angle of robot, in degrees, positive is leaning forward, 0 is vertical
+balance.angleErr    | Difference between current angle (tilt) and desired angle (targetAngle)
+balance.pidRaw      | Calculated balance angle PID value before range checking
+balance.pid         | Calculated balance angle PID value after range checking (400<pid<400)
+balance.pidISum     | The I part of PID
+balance.pidDSlope   | The D part of PID
+balance.motorTicks  | The number of 20usec ticks before next step of the stepper motors by interrupt level
+flagsInHex          | Bit encoded indication of which routines have executed since last readIMU cycle
+tm_ROLEDtime        | Time spent in the routine that updates the right OLED since last readIMU cycle
+tm_MQpubCnt         | The number of times the MQTTpublish reoutine was executed since last readIMU cycle
+tm_uMDtime          | Telemetry measure: time spent in updateMetadata() since last readIMU cycle
 
-xxxxxxxxxx
-
-   6  tm_dmpGet       How long the dmpGet* call took
-   7  tm_allReadIMU   How long the readIMU call took
-   8  tm_oldbalByAng  How long the PREVIOUS balanceByAngle call took
-   9  balance.tilt    forward/backward angle of robot, in degrees, positive is leaning forward, 0 is vertical
-   10 balance.angleErr difference between current angle (tilt) and desired angle (targetAngle)
-   11 balance.pidRaw  calculated balance angle PID value before range checking
-   12 balance.pid     calculated balance angle PID value after range checking (400<pid<400)
-   13 balance.pidISum The I part if PID 
-   14 balance.pidDSlope  The D part of PID
-   15 balance.motorTicks The number of 20usec ticks before next step of the stepper motors by interrupt level
-   16 flagsinhex      bit encoded indication of which routines have executed since last readIMU cycle
-   17 tm_ROLEDtime    time spent in the routine that updates the right OLED since last readIMU cycle
-   18 tm_MQpubCnt     the number of times the MQTTpublish reoutine was executed since last readIMU cycle
-   19 tm_uMDtime      telemetry measure: time spent in updateMetadata() since last readIMU cycle
-xxxxxxxxxx
+## Health Configuration
+If you issue the command ```geththvar``` then a list of configuration variable values pertaining to the robot's operating health should get sent to the ```/hthCtl``` topic tree. At this time the logic too do this is in place but the variables themselves are not sent. Instead this message is issued ```no health control variables currently implemented```.
 
 ## Health Telemetry
 Twipe can generate real time health telemetry data. These messages are only sent out in response to a request sent via the MQTT broker in the form of the ```geththtel``` command. Responses are sent the the MQTT broker topic ```Twipe,<macaddress>/hthTel```, where the mac address comes from the hardware address assigned to the WiFi radio of the ESP32 SOC in the robot. The MAC address is displayed in the robots left OLED if you need to know what it is. 
