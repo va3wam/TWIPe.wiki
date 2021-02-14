@@ -22,7 +22,7 @@ Topic Tree                   | Use
 /hthTel                      | Outgoing health telemetry topic. See Health Telemetry section for details.
 /hthCtl                      | Outgoing reply to request to get health control params.
 /cfgCtl                      | Not implemented. Outgoing reply to request to get configuration control params.
-/shtCom                      | Outgoing spreadsheet comment topic.
+/shtCom                      | Outgoing spreadsheet comment topic. See spreadsheet support section for details.
 
 ## Twipe Command Console
 You can use a generic MQTT client such as MQTTfx to monitor and configure Twipe remotely. Alternatively you 
@@ -163,3 +163,6 @@ rightDrvFault       | Number of fault signals sent from right motor driver
 
 ## Motor Bench Test
 Takes the form ```motor,L,R``` where L is the speed of the left motor and R is the speed
+
+## Spreadsheet Support
+If you would like to do some analysis of the balance telemetry data without using the command console app then you can cut and paste raw telemetry data into a spreadsheet. To help with this there is an example Libre Office Calc Spreadsheet located in the /doc/balanceTelemetry directory of the Twipe repository. Subscribe to '#' on the MQTT broker then stand the robot up in order to start capturing data. By way of example, if you are usng Mosquitto as your broker then you can SSH into the host server and issue the command ``` mosquitto_sub -v -t '#' ``` to capture the data. When Twipe passes 30 degrees when you stand him up he issues formatted headers to the /shtCom topic tree. When you are selecting the data to copy from your terminal session be sure to include these headings. Instructions on how to use the spreadsheet are provided in the Instructions tab. 
