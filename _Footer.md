@@ -1,11 +1,5 @@
-<!DOCTYPE html>
 <html>
-<head>
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-</head>
-<body>
-<i class="fa fa-envelope-square fa-5x"></i>
-<!--use the fa-lg (33% increase), fa-2x, fa-3x, fa-4x, or fa-5x classes-->
-</body>
+   <a href=mailto:va3wam@gmail.com">Mail</a> |
+   <a href="https://va3wam.github.io/">Website</a> | 
+   <a href="https://www.youtube.com/channel/UC6i3Dskpp30PLlixvVUbntA/featured">Youtube</a>
 </html>
-
