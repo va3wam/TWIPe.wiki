@@ -1,8 +1,8 @@
 <html>
     <body>
-       <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-       <a href=mailto:va3wam@gmail.com"><i class="fa fa-envelope-square fa-5x"></i></a> |
-       <a href="https://va3wam.github.io/">Website</a> |
+       <a href=mailto:va3wam@gmail.com">Mail</a> |
+       <a href="https://va3wam.github.io/">Website</a> | 
+       <a href="https://www.youtube.com/channel/UC6i3Dskpp30PLlixvVUbntA/featured">Youtube</a>
        <h2>Robot Details</h2>
        <ul>
           <li><a href="https://github.com/va3wam/TWIPe/wiki/Home">Home</a></li>
