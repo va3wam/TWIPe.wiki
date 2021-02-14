@@ -1,1 +1,1 @@
-[va3wam Wiki](https://github.com/va3wam/va3wam.github.io/wiki)  |  [va3wam Pages](https://va3wam.github.io/)  |  [github Glossary](https://help.github.com/en/github/getting-started-with-github/github-glossary) 
+[fas fa-fw fa-envelope-square](mailto:va3wam@gmail.com)  |  [va3wam Pages](https://va3wam.github.io/)  |  [github Glossary](https://help.github.com/en/github/getting-started-with-github/github-glossary) 
