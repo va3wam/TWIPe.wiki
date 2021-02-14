@@ -108,8 +108,8 @@ Twipe can generate real time balance telemetry data. Generation of this data can
 Parameter           | Meaning
 :-------------------|:-------------------------------------------------------------------------------------------
 millis              | Time stamp in milliseconds since boot up when message was generated according to the robot 
-tm_IMUdelta         | Details go here
-tm_readFIFO         | Details go here
+tm_IMUdelta         | Time (millis) between goIMU() calls.
+tm_readFIFO         | How long it took to get the last DMP data packet from the IMU
 tm_dmpGet           | Details go here
 tm_allReadIMU       | Details go here
 tm_OldbalByAng      | Details go here
@@ -124,6 +124,24 @@ flagsInHex          | Details go here
 tm_ROLEDtime        | Details go here
 tm_MQpubCnt         | Details go here
 tm_uMDtime          | Details go here
+
+xxxxxxxxxx
+
+   6  tm_dmpGet       How long the dmpGet* call took
+   7  tm_allReadIMU   How long the readIMU call took
+   8  tm_oldbalByAng  How long the PREVIOUS balanceByAngle call took
+   9  balance.tilt    forward/backward angle of robot, in degrees, positive is leaning forward, 0 is vertical
+   10 balance.angleErr difference between current angle (tilt) and desired angle (targetAngle)
+   11 balance.pidRaw  calculated balance angle PID value before range checking
+   12 balance.pid     calculated balance angle PID value after range checking (400<pid<400)
+   13 balance.pidISum The I part if PID 
+   14 balance.pidDSlope  The D part of PID
+   15 balance.motorTicks The number of 20usec ticks before next step of the stepper motors by interrupt level
+   16 flagsinhex      bit encoded indication of which routines have executed since last readIMU cycle
+   17 tm_ROLEDtime    time spent in the routine that updates the right OLED since last readIMU cycle
+   18 tm_MQpubCnt     the number of times the MQTTpublish reoutine was executed since last readIMU cycle
+   19 tm_uMDtime      telemetry measure: time spent in updateMetadata() since last readIMU cycle
+xxxxxxxxxx
 
 ## Health Telemetry
 Twipe can generate real time health telemetry data. These messages are only sent out in response to a request sent via the MQTT broker in the form of the ```geththtel``` command. Responses are sent the the MQTT broker topic ```Twipe,<macaddress>/hthTel```, where the mac address comes from the hardware address assigned to the WiFi radio of the ESP32 SOC in the robot. The MAC address is displayed in the robots left OLED if you need to know what it is. 
