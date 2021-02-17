@@ -51,7 +51,7 @@ protocol mqtt
 ```
 
 Save and exit the config file. To load the new configuration you must restart the Mosquitto service by typing 
-_sudo systemctl restart mosqiotto_ . To subscribe to all topics on the MQTT broker from your terminal 
+```sudo systemctl restart mosqiotto`` . To subscribe to all topics on the MQTT broker from your terminal 
 session type the command `mosquitto_sub -v -t '#'`.
 
 At this point you have enabled your Mosquitto MQTT broker to accept both MQTT connections (which the Twipe
