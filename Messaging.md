@@ -40,7 +40,7 @@ instructions were tested on a Raspberry Pi 3 B v1.2.
 
 Any file with a .conf extension located in the /etc/mosquitto/conf.d will be processed when the mosquitto
 service starts. We'll creat a config file called websocket. To do this ssh into your Raspberry Pi and then
-create the file using the command <i> nano /etc/mosquitto/conf.d/websocket.conf </i>. This is what you need
+create the file using the command ```nano /etc/mosquitto/conf.d/websocket.conf```. This is what you need
 to put into the config file:
 
 ```
@@ -51,7 +51,7 @@ protocol mqtt
 ```
 
 Save and exit the config file. To load the new configuration you must restart the Mosquitto service by typing 
-```sudo systemctl restart mosqiotto`` . To subscribe to all topics on the MQTT broker from your terminal 
+```sudo systemctl restart mosqiotto``` . To subscribe to all topics on the MQTT broker from your terminal 
 session type the command `mosquitto_sub -v -t '#'`.
 
 At this point you have enabled your Mosquitto MQTT broker to accept both MQTT connections (which the Twipe
